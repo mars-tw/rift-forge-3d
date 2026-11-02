@@ -7,15 +7,15 @@ namespace RiftForge
 
     public static class RiftRoutes
     {
-        public static string Name(RiftRoute route) => new[] { "裂隙巡行", "回聲試煉", "獵陣試煉", "熔核試煉" }[(int)route];
+        public static string Name(RiftRoute route) => new[] { "爐域巡守", "回聲試煉", "獵陣試煉", "熔核試煉" }[(int)route];
         public static string Description(RiftRoute route) => new[] {
             "四波遠征，擊倒守門者。每波後鍛造。",
             "追擊者連砸兩次；離開第一個紅圈後繼續移動。",
             "衝鋒者交錯進攻；橫向閃避，抓住收招空檔。",
             "守門者帶著護衛登場；先拆衝鋒，再找反擊。" }[(int)route];
         public static string Story(RiftRoute route, int wave) => route == RiftRoute.Campaign
-            ? new[] { "爐火尚存。從第一道裂縫帶回碎片。", "裂隙學會了衝鋒。別沿著槍尖逃。", "更深處的回音，正在呼喚守門者。", "最後一道門，需要你親手封上。" }[wave - 1]
-            : wave == 3 ? "終點近了。把這次鍛造留在裂隙裡。" : "每一道落點都留下回聲。看清，再出手。";
+            ? new[] { "爐火尚存。從第一座爐關帶回碎片。", "敵陣學會了衝鋒。別沿著槍尖逃。", "更深處的回音，正在呼喚守門者。", "最後一道門，需要你親手封上。" }[wave - 1]
+            : wave == 3 ? "終點近了。把這次鍛造刻進印記裡。" : "每一道落點都留下回聲。看清，再出手。";
         public static int RequiredSeals(RiftRoute route) => route == RiftRoute.Hunt ? 1 : route == RiftRoute.Crucible ? 3 : 0;
         public static int Waves(RiftRoute route) => route == RiftRoute.Campaign ? 4 : 3;
         public static int Count(RiftRoute route, int wave)

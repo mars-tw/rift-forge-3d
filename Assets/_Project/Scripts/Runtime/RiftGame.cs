@@ -50,7 +50,7 @@ namespace RiftForge
         }
         public void ReturnToTitle()
         {
-            ClearEncounter(); paused = false; run.ReturnToTitle();
+            ClearEncounter(); paused = false; run.ReturnToTitle(); playerCharacter?.ResetActions();
             playerController.enabled = false; moveSource?.SetApplicationPaused(true);
             Time.timeScale = 1f; hitStop = slowMotion = 0f;
             audioFx.SetMusicIntensity(0.35f); hud.Refresh();
@@ -110,6 +110,17 @@ namespace RiftForge
         public float DodgeCooldownRemaining => dodgeCooldown;
         public float DodgeCooldownTotal => run == null ? 1f : run.DodgeCooldown;
         public bool IsStrikePending => strikePending;
+        /// <summary>Animator state of the player at the most recent strike impact (for timing verification).</summary>
+        public bool LastImpactWasSwordSlash { get; private set; }
+        public float LastImpactSlashNormalized { get; private set; } = -1f;
+        public int StrikeImpacts { get; private set; }
+
+        private void RecordStrikeImpactPose()
+        {
+            StrikeImpacts++;
+            LastImpactWasSwordSlash = playerCharacter != null && playerCharacter.IsInState("SwordSlash");
+            LastImpactSlashNormalized = LastImpactWasSwordSlash ? playerCharacter.ActiveState.normalizedTime : -1f;
+        }
         public string CurrentHint => IsInitiation ? InitiationHint : hintTime > 0f ? hint : "";
         public RunScore? LastScore { get; private set; }
         public bool LastScoreIsBest { get; private set; }
@@ -273,6 +284,7 @@ namespace RiftForge
             player.rotation = Quaternion.identity;
             attackCooldown = dodgeCooldown = dodgeTime = invulnerableTime = windup = 0f;
             strikePending = false;
+            if (playerCharacter != null) playerCharacter.ResetActions();
             playerController.enabled = true;
             moveSource?.SetApplicationPaused(false);
             lastPhase = RunPhase.Combat;
@@ -388,6 +400,7 @@ namespace RiftForge
             strikePending = false;
             windup = 0f;
             StrikeKind kind = pendingStrike;
+            RecordStrikeImpactPose();
             float reach = CombatRhythm.Reach(kind);
             float arc = CombatRhythm.ArcDot(kind);
             int damage = Mathf.RoundToInt(run.AttackDamage * CombatRhythm.DamageMultiplier(kind));
@@ -464,6 +477,7 @@ namespace RiftForge
             // Dodging cancels a strike that has not reached its impact frame.
             strikePending = false;
             windup = 0f;
+            if (playerCharacter != null) playerCharacter.PlayRoll();
             dodgeCooldown = run.DodgeCooldown;
             dodgeTime = 0.25f;
             invulnerableTime = 0.4f;
@@ -517,6 +531,7 @@ namespace RiftForge
             damageTaken += damage;
             rhythm.RegisterPlayerHurt();
             hurtFlash = 0.18f;
+            if (playerCharacter != null && run.Phase != RunPhase.Defeat) playerCharacter.PlayHit();
             audioFx.Play(RiftSfx.Hurt);
             rig?.AddTrauma(0.45f);
             hud.PulseHurt();
@@ -556,7 +571,7 @@ namespace RiftForge
             if (run.EnemiesRemaining == 0)
             {
                 slowMotion = enemy.IsBoss ? 1.1f : 0.45f;
-                hud.ShowBanner(enemy.IsBoss ? "守門者已倒下" : "裂隙已清除",
+                hud.ShowBanner(enemy.IsBoss ? "守門者已倒下" : "爐域已淨空",
                     enemy.IsBoss ? "收取核心碎片" : "收集碎片，準備鍛造", Palette.Gold);
             }
             enemy.PlayDeath();
@@ -670,11 +685,11 @@ namespace RiftForge
             if (run.Route != RiftRoute.Campaign)
                 hud.ShowBanner($"{RiftRoutes.Name(run.Route)}　{run.Wave}/3", RiftRoutes.Description(run.Route), Palette.Cyan);
             else if (run.IsBossWave)
-                hud.ShowBanner("最後裂隙", "守門者甦醒", Palette.Danger);
+                hud.ShowBanner("最終爐關", "守門者甦醒", Palette.Danger);
             else
             {
                 int lancers = run.Wave - 1;
-                hud.ShowBanner($"RIFT {run.Wave}",
+                hud.ShowBanner($"WAVE {run.Wave}",
                     lancers > 0 ? $"{count} 隻敵人，含 {lancers} 隻直線衝鋒者" : $"{count} 隻追擊者",
                     Palette.Cyan);
             }

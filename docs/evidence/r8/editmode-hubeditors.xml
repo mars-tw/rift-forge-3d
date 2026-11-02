@@ -1,0 +1,884 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="125" result="Passed" total="125" passed="125" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:50Z" duration="1.2989879">
+  <test-suite type="TestSuite" id="1000" name="Sigilsmith" fullname="Sigilsmith" runstate="Runnable" testcasecount="125" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:50Z" duration="1.298988" total="125" passed="125" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1158" name="RiftForge.Tests.EditMode.dll" fullname="C:/Users/digimkt/Desktop/RiftForgeBuild/Library/ScriptAssemblies/RiftForge.Tests.EditMode.dll" runstate="Runnable" testcasecount="125" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:50Z" duration="1.292608" total="125" passed="125" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="45828" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1159" name="RiftForge" fullname="RiftForge" runstate="Runnable" testcasecount="125" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:50Z" duration="1.291557" total="125" passed="125" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1160" name="Tests" fullname="RiftForge.Tests" runstate="Runnable" testcasecount="125" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:50Z" duration="1.290639" total="125" passed="125" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1161" name="EditMode" fullname="RiftForge.Tests.EditMode" runstate="Runnable" testcasecount="125" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:50Z" duration="1.289552" total="125" passed="125" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="CameraRigTests" fullname="RiftForge.Tests.EditMode.CameraRigTests" classname="RiftForge.Tests.EditMode.CameraRigTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.025132" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="CalculateDampingFactor_ComposesAcrossHalfSteps" fullname="RiftForge.Tests.EditMode.CameraRigTests.CalculateDampingFactor_ComposesAcrossHalfSteps" methodname="CalculateDampingFactor_ComposesAcrossHalfSteps" classname="RiftForge.Tests.EditMode.CameraRigTests" runstate="Runnable" seed="2015894044" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.011469" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="CalculateDampingFactor_MatchesExponentialFormula" fullname="RiftForge.Tests.EditMode.CameraRigTests.CalculateDampingFactor_MatchesExponentialFormula" methodname="CalculateDampingFactor_MatchesExponentialFormula" classname="RiftForge.Tests.EditMode.CameraRigTests" runstate="Runnable" seed="2107873824" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.000935" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1090" name="CameraShakeTests" fullname="RiftForge.Tests.EditMode.CameraShakeTests" classname="RiftForge.Tests.EditMode.CameraShakeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.001207" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1091" name="TraumaDecaysLinearlyAndClamps" fullname="RiftForge.Tests.EditMode.CameraShakeTests.TraumaDecaysLinearlyAndClamps" methodname="TraumaDecaysLinearlyAndClamps" classname="RiftForge.Tests.EditMode.CameraShakeTests" runstate="Runnable" seed="1952255936" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.000444" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1071" name="CombatRhythmTests" fullname="RiftForge.Tests.EditMode.CombatRhythmTests" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.005773" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1072" name="ComboChainsSlashCrossFinisherThenRestarts" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.ComboChainsSlashCrossFinisherThenRestarts" methodname="ComboChainsSlashCrossFinisherThenRestarts" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="547918434" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.001092" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1073" name="ComboResetsWhenTheWindowExpires" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.ComboResetsWhenTheWindowExpires" methodname="ComboResetsWhenTheWindowExpires" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="1684539818" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.000452" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1074" name="FinisherHasWiderArcMoreReachAndDamage" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.FinisherHasWiderArcMoreReachAndDamage" methodname="FinisherHasWiderArcMoreReachAndDamage" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="1486903418" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.001433" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1075" name="HitsFillChargeAndAFullMeterTurnsTheNextStrikeIntoBurst" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.HitsFillChargeAndAFullMeterTurnsTheNextStrikeIntoBurst" methodname="HitsFillChargeAndAFullMeterTurnsTheNextStrikeIntoBurst" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="394741948" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.001076" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1078" name="PerfectDodgeArmsACounterThatExpires" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.PerfectDodgeArmsACounterThatExpires" methodname="PerfectDodgeArmsACounterThatExpires" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="1724411027" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.000291" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1077" name="PerfectDodgeWindowOnlyAcceptsLateDodgesInsideTheThreat" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.PerfectDodgeWindowOnlyAcceptsLateDodgesInsideTheThreat" methodname="PerfectDodgeWindowOnlyAcceptsLateDodgesInsideTheThreat" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="1913877000" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.000161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1079" name="TakingDamageBreaksTheStreakButKeepsTheBest" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.TakingDamageBreaksTheStreakButKeepsTheBest" methodname="TakingDamageBreaksTheStreakButKeepsTheBest" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="1476497105" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.000133" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1076" name="WhiffsDoNotBuildChargeOrStreak" fullname="RiftForge.Tests.EditMode.CombatRhythmTests.WhiffsDoNotBuildChargeOrStreak" methodname="WhiffsDoNotBuildChargeOrStreak" classname="RiftForge.Tests.EditMode.CombatRhythmTests" runstate="Runnable" seed="344751084" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:48Z" duration="0.000095" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1004" name="GameBootstrapTests" fullname="RiftForge.Tests.EditMode.GameBootstrapTests" classname="RiftForge.Tests.EditMode.GameBootstrapTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:49Z" duration="0.013788" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1005" name="Initialize_WithRequiredDependencies_AssignsCameraTargetAndIsIdempotent" fullname="RiftForge.Tests.EditMode.GameBootstrapTests.Initialize_WithRequiredDependencies_AssignsCameraTargetAndIsIdempotent" methodname="Initialize_WithRequiredDependencies_AssignsCameraTargetAndIsIdempotent" classname="RiftForge.Tests.EditMode.GameBootstrapTests" runstate="Runnable" seed="164774957" result="Passed" start-time="2026-11-02 08:38:48Z" end-time="2026-11-02 08:38:49Z" duration="0.013349" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1006" name="NativeReleaseGateTests" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.089408" total="50" passed="50" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1061" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.067233" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1049" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:\&quot;1\&quot;&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:\&quot;1\&quot;&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1430433649" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.063390" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1050" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:1.0&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:1.0&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="514969460" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000337" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1051" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:null&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:null&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="522700718" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000120" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1052" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:\&quot;true\&quot;&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:\&quot;true\&quot;&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="705466370" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000072" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1053" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:1&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:1&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1028569301" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000064" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1054" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:null&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:null&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1486305300" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000062" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1055" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;&quot;,&quot;\&quot;sourceStage\&quot;:null&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;&quot;,&quot;\&quot;sourceStage\&quot;:null&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="80341495" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000061" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1056" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;mainScene\&quot;:\&quot;Assets/_Project/Scenes/Main.unity\&quot;&quot;,&quot;\&quot;mainScene\&quot;:null&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;mainScene\&quot;:\&quot;Assets/_Project/Scenes/Main.unity\&quot;&quot;,&quot;\&quot;mainScene\&quot;:null&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="647961434" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000059" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1057" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:true,\&quot;readyForStore\&quot;:true&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:true,\&quot;readyForStore\&quot;:true&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1434405078" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000070" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1058" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:1,\&quot;schemaVersion\&quot;:1&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;schemaVersion\&quot;:1&quot;,&quot;\&quot;schemaVersion\&quot;:1,\&quot;schemaVersion\&quot;:1&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1893800866" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000062" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1059" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:true,\&quot;\\u0072eadyForStore\&quot;:true&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;readyForStore\&quot;:true&quot;,&quot;\&quot;readyForStore\&quot;:true,\&quot;\\u0072eadyForStore\&quot;:true&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="145172092" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.001509" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1060" name="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;&quot;,&quot;\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;,\&quot;\\u0073ourceStage\&quot;:\&quot;complete-game\&quot;&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess(&quot;\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;&quot;,&quot;\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;,\&quot;\\u0073ourceStage\&quot;:\&quot;complete-game\&quot;&quot;)" methodname="CoercibleWrongTypesAndDuplicates_AreRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1543833675" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000098" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1029" name="CompleteReadyConfig_ChecksExactRealSceneAndIsAccepted" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CompleteReadyConfig_ChecksExactRealSceneAndIsAccepted" methodname="CompleteReadyConfig_ChecksExactRealSceneAndIsAccepted" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1064787737" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000790" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="CompleteStageWithReadyFalse_IsStillBlocked" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.CompleteStageWithReadyFalse_IsStillBlocked" methodname="CompleteStageWithReadyFalse_IsStillBlocked" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="2106001096" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000701" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1065" name="ContentAfterCompleteRoot_IsRejected" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.ContentAfterCompleteRoot_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000949" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1062" name="ContentAfterCompleteRoot_IsRejected(&quot; trailing&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.ContentAfterCompleteRoot_IsRejected(&quot; trailing&quot;)" methodname="ContentAfterCompleteRoot_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="675818289" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000293" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1063" name="ContentAfterCompleteRoot_IsRejected(&quot; null&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.ContentAfterCompleteRoot_IsRejected(&quot; null&quot;)" methodname="ContentAfterCompleteRoot_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1433698992" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000050" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1064" name="ContentAfterCompleteRoot_IsRejected(&quot; {}&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.ContentAfterCompleteRoot_IsRejected(&quot; {}&quot;)" methodname="ContentAfterCompleteRoot_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1657859017" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000041" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1039" name="DevelopmentAndTestPlayers_AreOutsideReleaseGate" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DevelopmentAndTestPlayers_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000715" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1036" name="DevelopmentAndTestPlayers_AreOutsideReleaseGate(Android,ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DevelopmentAndTestPlayers_AreOutsideReleaseGate(Android,ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development)" methodname="DevelopmentAndTestPlayers_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1597662568" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000224" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1037" name="DevelopmentAndTestPlayers_AreOutsideReleaseGate(iOS,ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DevelopmentAndTestPlayers_AreOutsideReleaseGate(iOS,ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development)" methodname="DevelopmentAndTestPlayers_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="2124649334" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000050" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1038" name="DevelopmentAndTestPlayers_AreOutsideReleaseGate(Android,ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development, IncludeTestAssemblies)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DevelopmentAndTestPlayers_AreOutsideReleaseGate(Android,ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development, IncludeTestAssemblies)" methodname="DevelopmentAndTestPlayers_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="2038687706" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000039" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1027" name="DifferentMainPath_IsRejectedEvenIfSceneExists" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DifferentMainPath_IsRejectedEvenIfSceneExists" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000712" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1024" name="DifferentMainPath_IsRejectedEvenIfSceneExists(&quot;Assets/Scenes/SampleScene.unity&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DifferentMainPath_IsRejectedEvenIfSceneExists(&quot;Assets/Scenes/SampleScene.unity&quot;)" methodname="DifferentMainPath_IsRejectedEvenIfSceneExists" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="353130056" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000274" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1025" name="DifferentMainPath_IsRejectedEvenIfSceneExists(&quot;Assets/_Project/Scenes/Other.unity&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DifferentMainPath_IsRejectedEvenIfSceneExists(&quot;Assets/_Project/Scenes/Other.unity&quot;)" methodname="DifferentMainPath_IsRejectedEvenIfSceneExists" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1933747362" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000076" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1026" name="DifferentMainPath_IsRejectedEvenIfSceneExists(&quot;Assets/_Project/Scenes/main.unity&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.DifferentMainPath_IsRejectedEvenIfSceneExists(&quot;Assets/_Project/Scenes/main.unity&quot;)" methodname="DifferentMainPath_IsRejectedEvenIfSceneExists" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="978256135" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000057" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1067" name="EscapedRequiredKey_HasItsDecodedNameAndTypeChecked" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.EscapedRequiredKey_HasItsDecodedNameAndTypeChecked" methodname="EscapedRequiredKey_HasItsDecodedNameAndTypeChecked" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="963810810" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000203" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="FoundationStage_CannotBeReleasedByFlippingReadyFlag" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.FoundationStage_CannotBeReleasedByFlippingReadyFlag" methodname="FoundationStage_CannotBeReleasedByFlippingReadyFlag" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="919771674" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000218" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1014" name="MalformedConfig_FailsClosed" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MalformedConfig_FailsClosed" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.010431" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1008" name="MalformedConfig_FailsClosed(null)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MalformedConfig_FailsClosed(null)" methodname="MalformedConfig_FailsClosed" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1947566216" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000216" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1009" name="MalformedConfig_FailsClosed(&quot;&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MalformedConfig_FailsClosed(&quot;&quot;)" methodname="MalformedConfig_FailsClosed" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1646484527" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000050" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1010" name="MalformedConfig_FailsClosed(&quot;not JSON&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MalformedConfig_FailsClosed(&quot;not JSON&quot;)" methodname="MalformedConfig_FailsClosed" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1402721117" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000039" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1011" name="MalformedConfig_FailsClosed(&quot;{ this is not JSON }&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MalformedConfig_FailsClosed(&quot;{ this is not JSON }&quot;)" methodname="MalformedConfig_FailsClosed" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="904965889" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.009331" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1012" name="MalformedConfig_FailsClosed(&quot;{\&quot;schemaVersion\&quot;:1,\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MalformedConfig_FailsClosed(&quot;{\&quot;schemaVersion\&quot;:1,\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;&quot;)" methodname="MalformedConfig_FailsClosed" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="334762137" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000122" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1013" name="MalformedConfig_FailsClosed(&quot;{\&quot;schemaVersion\&quot;:1,\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;,\&quot;readyForStore\&quot;:true,\&quot;mainScene\&quot;:\&quot;Assets/_Project/Scenes/Main.unity\&quot;}{}&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MalformedConfig_FailsClosed(&quot;{\&quot;schemaVersion\&quot;:1,\&quot;sourceStage\&quot;:\&quot;complete-game\&quot;,\&quot;readyForStore\&quot;:true,\&quot;mainScene\&quot;:\&quot;Assets/_Project/Scenes/Main.unity\&quot;}{}&quot;)" methodname="MalformedConfig_FailsClosed" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="944716417" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000069" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1007" name="MissingConfig_FailsBeforeSceneValidation" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MissingConfig_FailsBeforeSceneValidation" methodname="MissingConfig_FailsBeforeSceneValidation" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1997357678" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000442" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="MissingOrInvalidMainSceneAsset_IsRejected" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.MissingOrInvalidMainSceneAsset_IsRejected" methodname="MissingOrInvalidMainSceneAsset_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1856350529" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000262" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1066" name="NestedExtrasAndEscapedStringDelimiters_DoNotCauseFalseBoundaryFailure" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NestedExtrasAndEscapedStringDelimiters_DoNotCauseFalseBoundaryFailure" methodname="NestedExtrasAndEscapedStringDelimiters_DoNotCauseFalseBoundaryFailure" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1151171214" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000491" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1032" name="NonDevelopmentMobilePlayer_RequiresReleaseValidation" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NonDevelopmentMobilePlayer_RequiresReleaseValidation" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000637" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1030" name="NonDevelopmentMobilePlayer_RequiresReleaseValidation(Android)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NonDevelopmentMobilePlayer_RequiresReleaseValidation(Android)" methodname="NonDevelopmentMobilePlayer_RequiresReleaseValidation" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1183092477" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000173" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1031" name="NonDevelopmentMobilePlayer_RequiresReleaseValidation(iOS)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NonDevelopmentMobilePlayer_RequiresReleaseValidation(iOS)" methodname="NonDevelopmentMobilePlayer_RequiresReleaseValidation" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="830410642" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000046" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1043" name="NonMobileBuilds_AreOutsideReleaseGate" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NonMobileBuilds_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000473" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1040" name="NonMobileBuilds_AreOutsideReleaseGate(StandaloneWindows64)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NonMobileBuilds_AreOutsideReleaseGate(StandaloneWindows64)" methodname="NonMobileBuilds_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1410485697" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000098" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1041" name="NonMobileBuilds_AreOutsideReleaseGate(StandaloneOSX)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NonMobileBuilds_AreOutsideReleaseGate(StandaloneOSX)" methodname="NonMobileBuilds_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="618282693" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000039" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1042" name="NonMobileBuilds_AreOutsideReleaseGate(WebGL)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.NonMobileBuilds_AreOutsideReleaseGate(WebGL)" methodname="NonMobileBuilds_AreOutsideReleaseGate" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1062688151" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000031" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1048" name="RequiredFieldMissing_IsRejectedBeforeSceneAccess" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.RequiredFieldMissing_IsRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000809" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1044" name="RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;schemaVersion&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;schemaVersion&quot;)" methodname="RequiredFieldMissing_IsRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="145654933" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000268" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1045" name="RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;sourceStage&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;sourceStage&quot;)" methodname="RequiredFieldMissing_IsRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1127901186" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000072" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1046" name="RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;readyForStore&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;readyForStore&quot;)" methodname="RequiredFieldMissing_IsRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1912490163" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000056" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1047" name="RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;mainScene&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.RequiredFieldMissing_IsRejectedBeforeSceneAccess(&quot;mainScene&quot;)" methodname="RequiredFieldMissing_IsRejectedBeforeSceneAccess" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="793021705" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000056" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1035" name="TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000380" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1033" name="TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease(Android)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease(Android)" methodname="TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="2126653359" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000098" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1034" name="TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease(iOS)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease(iOS)" methodname="TestAssemblyFlagAlone_CannotBypassNonDevelopmentRelease" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1737303167" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000036" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1019" name="UnknownStage_IsNotImplicitlyReleaseReady" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.UnknownStage_IsNotImplicitlyReleaseReady" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000592" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1016" name="UnknownStage_IsNotImplicitlyReleaseReady(&quot;unknown&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.UnknownStage_IsNotImplicitlyReleaseReady(&quot;unknown&quot;)" methodname="UnknownStage_IsNotImplicitlyReleaseReady" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1691726166" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000196" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1017" name="UnknownStage_IsNotImplicitlyReleaseReady(&quot;Complete-Game&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.UnknownStage_IsNotImplicitlyReleaseReady(&quot;Complete-Game&quot;)" methodname="UnknownStage_IsNotImplicitlyReleaseReady" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="764568450" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000065" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1018" name="UnknownStage_IsNotImplicitlyReleaseReady(&quot;&quot;)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.UnknownStage_IsNotImplicitlyReleaseReady(&quot;&quot;)" methodname="UnknownStage_IsNotImplicitlyReleaseReady" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1281355948" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000052" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1023" name="UnsupportedSchema_IsRejected" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.UnsupportedSchema_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000554" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1021" name="UnsupportedSchema_IsRejected(0)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.UnsupportedSchema_IsRejected(0)" methodname="UnsupportedSchema_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1001877832" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000246" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1022" name="UnsupportedSchema_IsRejected(2)" fullname="RiftForge.Tests.EditMode.NativeReleaseGateTests.UnsupportedSchema_IsRejected(2)" methodname="UnsupportedSchema_IsRejected" classname="RiftForge.Tests.EditMode.NativeReleaseGateTests" runstate="Runnable" seed="1209437362" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000070" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+            </test-suite>
+            <test-suite type="TestFixture" id="1068" name="PlayerControllerTests" fullname="RiftForge.Tests.EditMode.PlayerControllerTests" classname="RiftForge.Tests.EditMode.PlayerControllerTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.001341" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1069" name="CalculateMovementVector_NormalizesDiagonalDigitalInput" fullname="RiftForge.Tests.EditMode.PlayerControllerTests.CalculateMovementVector_NormalizesDiagonalDigitalInput" methodname="CalculateMovementVector_NormalizesDiagonalDigitalInput" classname="RiftForge.Tests.EditMode.PlayerControllerTests" runstate="Runnable" seed="2082857211" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000312" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1070" name="CalculateMovementVector_PreservesAnalogInputBelowUnitLength" fullname="RiftForge.Tests.EditMode.PlayerControllerTests.CalculateMovementVector_PreservesAnalogInputBelowUnitLength" methodname="CalculateMovementVector_PreservesAnalogInputBelowUnitLength" classname="RiftForge.Tests.EditMode.PlayerControllerTests" runstate="Runnable" seed="1212945371" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.000600" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1087" name="RiftAudioSynthTests" fullname="RiftForge.Tests.EditMode.RiftAudioSynthTests" classname="RiftForge.Tests.EditMode.RiftAudioSynthTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.049467" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1088" name="EverySoundIsAudibleBoundedAndEndsSilently" fullname="RiftForge.Tests.EditMode.RiftAudioSynthTests.EverySoundIsAudibleBoundedAndEndsSilently" methodname="EverySoundIsAudibleBoundedAndEndsSilently" classname="RiftForge.Tests.EditMode.RiftAudioSynthTests" runstate="Runnable" seed="1040530742" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.044520" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1089" name="SynthesisIsDeterministic" fullname="RiftForge.Tests.EditMode.RiftAudioSynthTests.SynthesisIsDeterministic" methodname="SynthesisIsDeterministic" classname="RiftForge.Tests.EditMode.RiftAudioSynthTests" runstate="Runnable" seed="90558834" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.004454" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1092" name="RiftDevelopmentBuildJdkTests" fullname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests" classname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:50Z" duration="0.906032" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1096" name="ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows" fullname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests.ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows" classname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.644070" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1094" name="ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows(False)" fullname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests.ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows(False)" methodname="ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows" classname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests" runstate="Runnable" seed="574716126" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.378292" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Switching Java Development Kit (JDK) to use embedded path.
+Switching Java Development Kit (JDK) to use embedded path.
+]]></output>
+                </test-case>
+                <test-case id="1095" name="ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows(True)" fullname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests.ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows(True)" methodname="ExistingEmbeddedPreference_IsRestoredWhenTheScopedOperationThrows" classname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests" runstate="Runnable" seed="1383423334" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:49Z" duration="0.265301" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Switching Java Development Kit (JDK) to use embedded path.
+Switching Java Development Kit (JDK) to use embedded path.
+Switching Java Development Kit (JDK) to use embedded path.
+]]></output>
+                </test-case>
+              </test-suite>
+              <test-case id="1093" name="MissingEmbeddedPreference_RemainsAbsentAfterSettingAnExplicitPath" fullname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests.MissingEmbeddedPreference_RemainsAbsentAfterSettingAnExplicitPath" methodname="MissingEmbeddedPreference_RemainsAbsentAfterSettingAnExplicitPath" classname="RiftForge.Tests.EditMode.RiftDevelopmentBuildJdkTests" runstate="Runnable" seed="1501393329" result="Passed" start-time="2026-11-02 08:38:49Z" end-time="2026-11-02 08:38:50Z" duration="0.261077" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Switching Java Development Kit (JDK) to use embedded path.
+Switching Java Development Kit (JDK) to use embedded path.
+Switching Java Development Kit (JDK) to use embedded path.
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1097" name="RiftMobileRulesTests" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.006588" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1105" name="AchievementsSurviveReloadAndDoNotGrantRepeatedRewards" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.AchievementsSurviveReloadAndDoNotGrantRepeatedRewards" methodname="AchievementsSurviveReloadAndDoNotGrantRepeatedRewards" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="901412318" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.002629" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1104" name="DailyRewardPersistsAndCannotBeClaimedTwiceOrByRollingClockBack" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.DailyRewardPersistsAndCannotBeClaimedTwiceOrByRollingClockBack" methodname="DailyRewardPersistsAndCannotBeClaimedTwiceOrByRollingClockBack" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="1739796461" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000600" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1102" name="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001595" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1098" name="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Campaign,4)" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Campaign,4)" methodname="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="906879372" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000928" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1099" name="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Echo,3)" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Echo,3)" methodname="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="834423964" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000080" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1100" name="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Hunt,3)" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Hunt,3)" methodname="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="1283122330" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000070" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1101" name="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Crucible,3)" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops(Crucible,3)" methodname="EveryRouteReachesVictoryOnlyAfterCollectingFinalDrops" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="186368988" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000074" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1106" name="InvalidProgressAndCatalogIndicesAreBounded" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.InvalidProgressAndCatalogIndicesAreBounded" methodname="InvalidProgressAndCatalogIndicesAreBounded" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="1354583065" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000350" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1103" name="TrialsHaveDistinctCompositionAndLockedTiers" fullname="RiftForge.Tests.EditMode.RiftMobileRulesTests.TrialsHaveDistinctCompositionAndLockedTiers" methodname="TrialsHaveDistinctCompositionAndLockedTiers" classname="RiftForge.Tests.EditMode.RiftMobileRulesTests" runstate="Runnable" seed="1626147034" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000388" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1107" name="RiftR8RenameAndAnimatorTests" fullname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" classname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.133045" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1110" name="CharacterModelsImportAsGenericWithNamedLoopingClips" fullname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests.CharacterModelsImportAsGenericWithNamedLoopingClips" methodname="CharacterModelsImportAsGenericWithNamedLoopingClips" classname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" runstate="Runnable" seed="2089616546" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.079657" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1111" name="ControllerHasEveryCombatStateAndEventTransition" fullname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests.ControllerHasEveryCombatStateAndEventTransition" methodname="ControllerHasEveryCombatStateAndEventTransition" classname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" runstate="Runnable" seed="404069520" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.023439" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1112" name="EnemyOverridesUseEachModelsOwnClips" fullname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests.EnemyOverridesUseEachModelsOwnClips" methodname="EnemyOverridesUseEachModelsOwnClips" classname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" runstate="Runnable" seed="1124943407" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.007052" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1108" name="PlayerFacingRuntimeStringsUseForgeWordingOnly" fullname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests.PlayerFacingRuntimeStringsUseForgeWordingOnly" methodname="PlayerFacingRuntimeStringsUseForgeWordingOnly" classname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" runstate="Runnable" seed="501890980" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.011748" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1109" name="ProductNameIsSigilsmithEverywhereButIdentifiersStay" fullname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests.ProductNameIsSigilsmithEverywhereButIdentifiersStay" methodname="ProductNameIsSigilsmithEverywhereButIdentifiersStay" classname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" runstate="Runnable" seed="1336685760" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.003415" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1113" name="SlashImpactConstantMatchesTheClipsFastestFistFrame" fullname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests.SlashImpactConstantMatchesTheClipsFastestFistFrame" methodname="SlashImpactConstantMatchesTheClipsFastestFistFrame" classname="RiftForge.Tests.EditMode.RiftR8RenameAndAnimatorTests" runstate="Runnable" seed="1047858878" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.005713" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1114" name="RiftRunStateTests" fullname="RiftForge.Tests.EditMode.RiftRunStateTests" classname="RiftForge.Tests.EditMode.RiftRunStateTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.002485" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1117" name="BossVictoryRequiresCollectionAndDefeatTakesPrecedence" fullname="RiftForge.Tests.EditMode.RiftRunStateTests.BossVictoryRequiresCollectionAndDefeatTakesPrecedence" methodname="BossVictoryRequiresCollectionAndDefeatTakesPrecedence" classname="RiftForge.Tests.EditMode.RiftRunStateTests" runstate="Runnable" seed="1943233653" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000702" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1118" name="CollectedBossDropWins" fullname="RiftForge.Tests.EditMode.RiftRunStateTests.CollectedBossDropWins" methodname="CollectedBossDropWins" classname="RiftForge.Tests.EditMode.RiftRunStateTests" runstate="Runnable" seed="1422579532" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000181" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1116" name="ForgePurchasesScaleAndCannotOverspend" fullname="RiftForge.Tests.EditMode.RiftRunStateTests.ForgePurchasesScaleAndCannotOverspend" methodname="ForgePurchasesScaleAndCannotOverspend" classname="RiftForge.Tests.EditMode.RiftRunStateTests" runstate="Runnable" seed="1665782553" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000346" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1115" name="WaveOnlyEndsWhenEveryEnemyDropIsCollected" fullname="RiftForge.Tests.EditMode.RiftRunStateTests.WaveOnlyEndsWhenEveryEnemyDropIsCollected" methodname="WaveOnlyEndsWhenEveryEnemyDropIsCollected" classname="RiftForge.Tests.EditMode.RiftRunStateTests" runstate="Runnable" seed="1336496372" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000159" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1119" name="RiftStoreRulesTests" fullname="RiftForge.Tests.EditMode.RiftStoreRulesTests" classname="RiftForge.Tests.EditMode.RiftStoreRulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.003258" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1121" name="ForgeCheckpointRoundTripsPurchasedUpgradeAndRejectsInvalidData" fullname="RiftForge.Tests.EditMode.RiftStoreRulesTests.ForgeCheckpointRoundTripsPurchasedUpgradeAndRejectsInvalidData" methodname="ForgeCheckpointRoundTripsPurchasedUpgradeAndRejectsInvalidData" classname="RiftForge.Tests.EditMode.RiftStoreRulesTests" runstate="Runnable" seed="499076376" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001403" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1120" name="ImprintsKeepThreeLatestGroundPointsAndConsumeOnlyOnce" fullname="RiftForge.Tests.EditMode.RiftStoreRulesTests.ImprintsKeepThreeLatestGroundPointsAndConsumeOnlyOnce" methodname="ImprintsKeepThreeLatestGroundPointsAndConsumeOnlyOnce" classname="RiftForge.Tests.EditMode.RiftStoreRulesTests" runstate="Runnable" seed="1338616973" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000983" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1122" name="InitiationCompletionIsPersistentAndGrantsNoSeal" fullname="RiftForge.Tests.EditMode.RiftStoreRulesTests.InitiationCompletionIsPersistentAndGrantsNoSeal" methodname="InitiationCompletionIsPersistentAndGrantsNoSeal" classname="RiftForge.Tests.EditMode.RiftStoreRulesTests" runstate="Runnable" seed="1632611201" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000301" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1123" name="RiftWaveContractTests" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.003137" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1131" name="CheckpointsPreserveForgeSettlementButCombatRestartsWholeWave" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.CheckpointsPreserveForgeSettlementButCombatRestartsWholeWave" methodname="CheckpointsPreserveForgeSettlementButCombatRestartsWholeWave" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="140536470" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000806" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1127" name="ContractsUseRealImpactsAndPayOnceAfterCollection" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.ContractsUseRealImpactsAndPayOnceAfterCollection" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000824" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1124" name="ContractsUseRealImpactsAndPayOnceAfterCollection(Counter,Counter,1,0,1,4)" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.ContractsUseRealImpactsAndPayOnceAfterCollection(Counter,Counter,1,0,1,4)" methodname="ContractsUseRealImpactsAndPayOnceAfterCollection" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="1912454747" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000317" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1125" name="ContractsUseRealImpactsAndPayOnceAfterCollection(Finisher,Finisher,1,0,2,5)" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.ContractsUseRealImpactsAndPayOnceAfterCollection(Finisher,Finisher,1,0,2,5)" methodname="ContractsUseRealImpactsAndPayOnceAfterCollection" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="1547003357" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000064" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1126" name="ContractsUseRealImpactsAndPayOnceAfterCollection(Imprint,Burst,0,2,2,6)" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.ContractsUseRealImpactsAndPayOnceAfterCollection(Imprint,Burst,0,2,2,6)" methodname="ContractsUseRealImpactsAndPayOnceAfterCollection" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="1065030458" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000047" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1129" name="ForgeSelectionPaysNothingAndDoesNotLimitMultiplePurchases" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.ForgeSelectionPaysNothingAndDoesNotLimitMultiplePurchases" methodname="ForgeSelectionPaysNothingAndDoesNotLimitMultiplePurchases" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="905500017" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000160" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1132" name="LegacyAndMalformedExtensionsAreHandledWithoutInventedRewards" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.LegacyAndMalformedExtensionsAreHandledWithoutInventedRewards" methodname="LegacyAndMalformedExtensionsAreHandledWithoutInventedRewards" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="1432424437" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000174" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="MissesWrongPhaseNoneAndDefeatNeverProgressOrPay" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.MissesWrongPhaseNoneAndDefeatNeverProgressOrPay" methodname="MissesWrongPhaseNoneAndDefeatNeverProgressOrPay" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="500234779" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000205" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1130" name="ProgressCapsInvalidSelectionFailsAndStartRunResetsAllContractState" fullname="RiftForge.Tests.EditMode.RiftWaveContractTests.ProgressCapsInvalidSelectionFailsAndStartRunResetsAllContractState" methodname="ProgressCapsInvalidSelectionFailsAndStartRunResetsAllContractState" classname="RiftForge.Tests.EditMode.RiftWaveContractTests" runstate="Runnable" seed="2100754385" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000179" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1080" name="RunScoreTests" fullname="RiftForge.Tests.EditMode.RunScoreTests" classname="RiftForge.Tests.EditMode.RunScoreTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001574" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1081" name="DefeatGradesByProgress" fullname="RiftForge.Tests.EditMode.RunScoreTests.DefeatGradesByProgress" methodname="DefeatGradesByProgress" classname="RiftForge.Tests.EditMode.RunScoreTests" runstate="Runnable" seed="635907142" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000301" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1084" name="MemoryRecordStoreKeepsOnlyBetterRuns" fullname="RiftForge.Tests.EditMode.RunScoreTests.MemoryRecordStoreKeepsOnlyBetterRuns" methodname="MemoryRecordStoreKeepsOnlyBetterRuns" classname="RiftForge.Tests.EditMode.RunScoreTests" runstate="Runnable" seed="413535106" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000332" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1083" name="PointsNeverNegativeAndBestComparisonIsStrict" fullname="RiftForge.Tests.EditMode.RunScoreTests.PointsNeverNegativeAndBestComparisonIsStrict" methodname="PointsNeverNegativeAndBestComparisonIsStrict" classname="RiftForge.Tests.EditMode.RunScoreTests" runstate="Runnable" seed="2102482104" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000135" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1082" name="SkillfulFastVictoryOutranksSloppySlowVictory" fullname="RiftForge.Tests.EditMode.RunScoreTests.SkillfulFastVictoryOutranksSloppySlowVictory" methodname="SkillfulFastVictoryOutranksSloppySlowVictory" classname="RiftForge.Tests.EditMode.RunScoreTests" runstate="Runnable" seed="1058203448" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000201" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1133" name="TouchMoveAreaTests" fullname="RiftForge.Tests.EditMode.TouchMoveAreaTests" classname="RiftForge.Tests.EditMode.TouchMoveAreaTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.024560" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1134" name="Drag_UsesLocalTravelRadiusWithoutMovingTheUIOrPlayer" fullname="RiftForge.Tests.EditMode.TouchMoveAreaTests.Drag_UsesLocalTravelRadiusWithoutMovingTheUIOrPlayer" methodname="Drag_UsesLocalTravelRadiusWithoutMovingTheUIOrPlayer" classname="RiftForge.Tests.EditMode.TouchMoveAreaTests" runstate="Runnable" seed="360077310" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.010616" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="DragThreshold_IsDisabledOnlyForCapturedPointer" fullname="RiftForge.Tests.EditMode.TouchMoveAreaTests.DragThreshold_IsDisabledOnlyForCapturedPointer" methodname="DragThreshold_IsDisabledOnlyForCapturedPointer" classname="RiftForge.Tests.EditMode.TouchMoveAreaTests" runstate="Runnable" seed="1024720192" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.002098" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1139" name="InvalidRadius_IsRepairedBeforeDividingDisplacement" fullname="RiftForge.Tests.EditMode.TouchMoveAreaTests.InvalidRadius_IsRepairedBeforeDividingDisplacement" methodname="InvalidRadius_IsRepairedBeforeDividingDisplacement" classname="RiftForge.Tests.EditMode.TouchMoveAreaTests" runstate="Runnable" seed="1535682744" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001081" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1135" name="OtherFingerDownDragAndUp_DoNotReplaceOriginOrMovement" fullname="RiftForge.Tests.EditMode.TouchMoveAreaTests.OtherFingerDownDragAndUp_DoNotReplaceOriginOrMovement" methodname="OtherFingerDownDragAndUp_DoNotReplaceOriginOrMovement" classname="RiftForge.Tests.EditMode.TouchMoveAreaTests" runstate="Runnable" seed="260036977" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.004024" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1136" name="PointerUpAndEndDrag_ClearOwnerWithoutAcceptingLateDrag" fullname="RiftForge.Tests.EditMode.TouchMoveAreaTests.PointerUpAndEndDrag_ClearOwnerWithoutAcceptingLateDrag" methodname="PointerUpAndEndDrag_ClearOwnerWithoutAcceptingLateDrag" classname="RiftForge.Tests.EditMode.TouchMoveAreaTests" runstate="Runnable" seed="26283192" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.002136" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1137" name="RightMouseButton_DoesNotCaptureOrReleaseMovement" fullname="RiftForge.Tests.EditMode.TouchMoveAreaTests.RightMouseButton_DoesNotCaptureOrReleaseMovement" methodname="RightMouseButton_DoesNotCaptureOrReleaseMovement" classname="RiftForge.Tests.EditMode.TouchMoveAreaTests" runstate="Runnable" seed="1043360000" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001344" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1140" name="TouchPlayerInputSourceTests" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.018273" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1144" name="CancelOwner_ClearsMovementAndRejectsStaleDragUntilNewPress" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.CancelOwner_ClearsMovementAndRejectsStaleDragUntilNewPress" methodname="CancelOwner_ClearsMovementAndRejectsStaleDragUntilNewPress" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="591854381" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001604" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1142" name="CapturedTouch_HasPriorityEvenAtRestAndDoesNotReadFallback" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.CapturedTouch_HasPriorityEvenAtRestAndDoesNotReadFallback" methodname="CapturedTouch_HasPriorityEvenAtRestAndDoesNotReadFallback" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1155884017" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001063" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1157" name="DeadZone_RejectsValuesWithNoUsableAnalogRange" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.DeadZone_RejectsValuesWithNoUsableAnalogRange" methodname="DeadZone_RejectsValuesWithNoUsableAnalogRange" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1267321752" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001592" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1150" name="DiagonalAndBeyondTravelRadius_CannotExceedUnitSpeed" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.DiagonalAndBeyondTravelRadius_CannotExceedUnitSpeed" methodname="DiagonalAndBeyondTravelRadius_CannotExceedUnitSpeed" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1814709250" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001323" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1155" name="Disable_ClearsPointerAndSuppressesAllInputUntilEnable" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.Disable_ClearsPointerAndSuppressesAllInputUntilEnable" methodname="Disable_ClearsPointerAndSuppressesAllInputUntilEnable" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1646511876" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001353" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1153" name="FocusLoss_SuppressesFallbackAndRequiresANewTouchAfterReturn" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.FocusLoss_SuppressesFallbackAndRequiresANewTouchAfterReturn" methodname="FocusLoss_SuppressesFallbackAndRequiresANewTouchAfterReturn" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="191739097" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001559" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1141" name="NoCapturedPointer_UsesCurrentFallbackAndClampsItsDiagonal" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.NoCapturedPointer_UsesCurrentFallbackAndClampsItsDiagonal" methodname="NoCapturedPointer_UsesCurrentFallbackAndClampsItsDiagonal" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="2052582074" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000747" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1152" name="NonFiniteInput_DoesNotPoisonPlayerMovement" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.NonFiniteInput_DoesNotPoisonPlayerMovement" methodname="NonFiniteInput_DoesNotPoisonPlayerMovement" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="103582670" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000285" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1148" name="RadialDeadZone_RejectsMovementAtOrBelowBoundary" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.RadialDeadZone_RejectsMovementAtOrBelowBoundary" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.001015" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1145" name="RadialDeadZone_RejectsMovementAtOrBelowBoundary(0.0f)" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.RadialDeadZone_RejectsMovementAtOrBelowBoundary(0.0f)" methodname="RadialDeadZone_RejectsMovementAtOrBelowBoundary" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="2067822570" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000292" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1146" name="RadialDeadZone_RejectsMovementAtOrBelowBoundary(0.1f)" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.RadialDeadZone_RejectsMovementAtOrBelowBoundary(0.1f)" methodname="RadialDeadZone_RejectsMovementAtOrBelowBoundary" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="337565673" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000054" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1147" name="RadialDeadZone_RejectsMovementAtOrBelowBoundary(0.2f)" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.RadialDeadZone_RejectsMovementAtOrBelowBoundary(0.2f)" methodname="RadialDeadZone_RejectsMovementAtOrBelowBoundary" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1689915175" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000039" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1149" name="RadialDeadZone_RemapsRemainingTravelContinuously" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.RadialDeadZone_RemapsRemainingTravelContinuously" methodname="RadialDeadZone_RemapsRemainingTravelContinuously" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="219090864" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000658" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1156" name="ResetTouch_IsIdempotentAndReturnsToFallback" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.ResetTouch_IsIdempotentAndReturnsToFallback" methodname="ResetTouch_IsIdempotentAndReturnsToFallback" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1361925032" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000205" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1154" name="ResumeWhileStillUnfocused_CannotReactivateMovement" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.ResumeWhileStillUnfocused_CannotReactivateMovement" methodname="ResumeWhileStillUnfocused_CannotReactivateMovement" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1183359440" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000287" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1143" name="SecondFinger_CannotCaptureMoveOrReleaseOwnersMovement" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.SecondFinger_CannotCaptureMoveOrReleaseOwnersMovement" methodname="SecondFinger_CannotCaptureMoveOrReleaseOwnersMovement" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1873242914" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000212" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1151" name="ZeroDeadZone_PreservesAnalogTravelAndAxisSigns" fullname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests.ZeroDeadZone_PreservesAnalogTravelAndAxisSigns" methodname="ZeroDeadZone_PreservesAnalogTravelAndAxisSigns" classname="RiftForge.Tests.EditMode.TouchPlayerInputSourceTests" runstate="Runnable" seed="1779188299" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000140" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1085" name="WaveCompositionTests" fullname="RiftForge.Tests.EditMode.WaveCompositionTests" classname="RiftForge.Tests.EditMode.WaveCompositionTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000738" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1086" name="LancersAreIntroducedGraduallyAndTheWardenIsAlone" fullname="RiftForge.Tests.EditMode.WaveCompositionTests.LancersAreIntroducedGraduallyAndTheWardenIsAlone" methodname="LancersAreIntroducedGraduallyAndTheWardenIsAlone" classname="RiftForge.Tests.EditMode.WaveCompositionTests" runstate="Runnable" seed="1977104584" result="Passed" start-time="2026-11-02 08:38:50Z" end-time="2026-11-02 08:38:50Z" duration="0.000371" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/digimkt/AppData/LocalLow/DefaultCompany/Sigilsmith\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

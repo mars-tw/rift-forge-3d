@@ -26,8 +26,6 @@ namespace RiftForge
         private float emergeDelay;
         private float emergeTime;
         private float flashTime;
-        private float punch;
-        private float walkPhase;
         private int health;
         private int maxHealth;
         private int strikeDamage;
@@ -37,16 +35,33 @@ namespace RiftForge
         private int chainRemaining;
         private bool chargeHit;
         private bool dead;
-        private Transform body;
-        private Transform leftLeg;
-        private Transform rightLeg;
         private Transform healthFill;
         private Transform healthBar;
         private Renderer[] renderers;
         private Material[] baseMaterials;
         private RiftCharacter character;
-        private void Update() { if (dead && character != null) character.Pose("Death", Time.deltaTime, 1.8f, false); }
-        public void PlayDeath() { if (character != null) character.Pose("Death", 0, 1.8f, false); Destroy(gameObject, 1.9f); }
+        private float deathClock;
+        /// <summary>Safety cap only; the corpse is normally recycled the frame its Death clip completes.</summary>
+        public const float DeathRecycleLimit = 4f;
+        public bool IsDying => dead;
+        public RiftCharacter Character => character;
+
+        private void Update()
+        {
+            bool paused = game != null && game.IsPaused;
+            if (character != null) character.SetFrozen(paused);
+            if (!dead || paused) return;
+            deathClock += Time.deltaTime;
+            if (character == null || character.DeathFinished || deathClock >= DeathRecycleLimit) Destroy(gameObject);
+        }
+
+        public void PlayDeath()
+        {
+            deathClock = 0f;
+            if (character != null) character.SetDead(true);
+        }
+
+        private float SlashRecovery => Kind == EnemyKind.Lancer ? 0.6f : IsBoss ? (Enraged ? 1.15f : 1.0f) : 0.72f;
 
         public bool EchoSlam { get; private set; }
         public void EnableEcho() => EchoSlam = Kind == EnemyKind.Stalker;
@@ -103,9 +118,6 @@ namespace RiftForge
         private void CacheVisuals()
         {
             character = GetComponentInChildren<RiftCharacter>();
-            body = transform.Find("Body");
-            leftLeg = transform.Find("Leg L");
-            rightLeg = transform.Find("Leg R");
             healthBar = transform.Find("Health Bar");
             healthFill = healthBar != null ? healthBar.Find("Fill") : null;
             if (healthBar != null) healthBar.gameObject.SetActive(false);
@@ -160,7 +172,6 @@ namespace RiftForge
                     {
                         Vector3 direction = delta.normalized;
                         transform.position += direction * (moveSpeed * deltaTime);
-                        walkPhase += deltaTime * moveSpeed * 3.2f;
                         Face(direction, deltaTime * 8f);
                     }
                     break;
@@ -177,7 +188,6 @@ namespace RiftForge
                 case Tactic.Charge:
                     float step = 17f * deltaTime;
                     transform.position = ClampToArena(transform.position + chargeDirection * step);
-                    walkPhase += deltaTime * 20f;
                     Vector3 toPlayer = game.PlayerPosition - transform.position;
                     toPlayer.y = 0f;
                     if (!chargeHit && toPlayer.sqrMagnitude <= (strikeRadius + 0.25f) * (strikeRadius + 0.25f))
@@ -222,6 +232,7 @@ namespace RiftForge
                 threat.transform.position = markedPoint;
             }
             threat.SetActive(true);
+            if (character != null) character.BeginSlash(telegraphLength, SlashRecovery);
             game.EnemyTelegraphed(this);
         }
 
@@ -241,7 +252,6 @@ namespace RiftForge
             if (offset.sqrMagnitude <= strikeRadius * strikeRadius)
                 game.TryDamagePlayer(strikeDamage, markedPoint);
             game.EnemyStrikeLanded(this, markedPoint, IsBoss);
-            punch = -0.35f;
 
             if (chainRemaining > 0)
             {
@@ -254,6 +264,7 @@ namespace RiftForge
                 markedPoint.y = 0.045f;
                 threat.transform.position = markedPoint;
                 threat.SetActive(true);
+                if (character != null) character.BeginSlash(0.8f, SlashRecovery);
                 game.EnemyTelegraphed(this);
                 return;
             }
@@ -269,7 +280,6 @@ namespace RiftForge
             if (dead || damage <= 0 || game == null || !game.CanSimulate) return;
             health = Mathf.Max(0, health - damage);
             flashTime = 0.09f;
-            punch = 0.3f;
             float resistance = IsBoss ? 0.25f : 1f;
             push.y = 0f;
             knockback += push * resistance;
@@ -281,7 +291,9 @@ namespace RiftForge
                     threat.SetActive(false);
                     tactic = Tactic.Recover;
                     timer = 0.65f;
+                    if (character != null) character.CancelSlash();
                 }
+                if (character != null) character.PlayHit();
                 if (IsBoss && !Enraged && health <= maxHealth / 2)
                 {
                     Enraged = true;
@@ -299,13 +311,7 @@ namespace RiftForge
 
         private void AnimateFeedback(float deltaTime)
         {
-            if (character != null)
-            {
-                if (flashTime > 0) character.Pose("RecieveHit", deltaTime, .2f, false);
-                else if (tactic == Tactic.Telegraph) character.SampleAt("SwordSlash", .4f * (1f - timer / Mathf.Max(.01f, telegraphTotal)));
-                else if (tactic == Tactic.Recover) character.SampleAt("SwordSlash", Mathf.Clamp01(.4f + (1f - timer) * .6f));
-                else character.Pose(tactic == Tactic.Pursue || tactic == Tactic.Charge ? "Run" : "Idle", deltaTime);
-            }
+            // Skeletal states are event driven (telegraph, strike, hit, death); see RiftCharacter.
             if (flashTime > 0f)
             {
                 flashTime -= Time.unscaledDeltaTime;
@@ -314,24 +320,6 @@ namespace RiftForge
                     if (renderers[i] != null) renderers[i].sharedMaterial = flashTime > 0f ? flash : baseMaterials[i];
             }
 
-            punch = Mathf.MoveTowards(punch, 0f, deltaTime * 2.2f);
-            if (body != null && tactic != Tactic.Emerge)
-            {
-                float crouch = 0f;
-                if (tactic == Tactic.Telegraph)
-                    crouch = 1f - Mathf.Clamp01(timer / Mathf.Max(0.01f, telegraphLength));
-                float breathe = Mathf.Sin(Time.time * 3.1f + transform.position.x) * 0.03f;
-                float sy = 1f + breathe - 0.16f * crouch + punch * 0.4f;
-                float sxz = 1f - breathe * 0.5f + 0.1f * crouch - punch * 0.25f;
-                body.localScale = Vector3.Scale(bodyBaseScale, new Vector3(sxz, sy, sxz));
-                body.localRotation = Quaternion.Euler(-14f * crouch + (tactic == Tactic.Charge ? 18f : 0f), 0f, 0f);
-            }
-            if (leftLeg != null && rightLeg != null)
-            {
-                float swing = Mathf.Sin(walkPhase) * 32f;
-                leftLeg.localRotation = Quaternion.Euler(swing, 0f, 0f);
-                rightLeg.localRotation = Quaternion.Euler(-swing, 0f, 0f);
-            }
             if (healthBar != null) healthBar.rotation = Quaternion.Euler(45f, 0f, 0f);
             if (healthFill != null)
             {
@@ -341,17 +329,10 @@ namespace RiftForge
             }
         }
 
-        private Vector3 bodyBaseScale = Vector3.one;
-        private bool bodyScaleCached;
         private bool emergeAnnounced;
 
         private void ApplyEmergePose(float t)
         {
-            if (body != null && !bodyScaleCached)
-            {
-                bodyBaseScale = body.localScale;
-                bodyScaleCached = true;
-            }
             float eased = 1f - (1f - t) * (1f - t);
             Vector3 p = transform.position;
             p.y = Mathf.Lerp(-2.4f * (IsBoss ? 1.6f : 1f), 0f, eased);

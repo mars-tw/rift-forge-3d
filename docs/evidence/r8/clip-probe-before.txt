@@ -1,0 +1,316 @@
+== Sentinel type=Legacy importAnimation=True
+  default CharacterArmature|Death take=CharacterArmature|Death frames=0-55 loop=False
+  default CharacterArmature|Defeat take=CharacterArmature|Defeat frames=0-60 loop=False
+  default CharacterArmature|Idle take=CharacterArmature|Idle frames=0-100 loop=False
+  default CharacterArmature|Jump take=CharacterArmature|Jump frames=0-25 loop=False
+  default CharacterArmature|PickUp take=CharacterArmature|PickUp frames=0-30 loop=False
+  default CharacterArmature|Punch take=CharacterArmature|Punch frames=0-18 loop=False
+  default CharacterArmature|RecieveHit take=CharacterArmature|RecieveHit frames=0-15 loop=False
+  default CharacterArmature|Roll take=CharacterArmature|Roll frames=0-22 loop=False
+  default CharacterArmature|Run take=CharacterArmature|Run frames=0-21 loop=False
+  default CharacterArmature|Run_Carry take=CharacterArmature|Run_Carry frames=0-21 loop=False
+  default CharacterArmature|Shoot_OneHanded take=CharacterArmature|Shoot_OneHanded frames=0-13 loop=False
+  default CharacterArmature|SitDown take=CharacterArmature|SitDown frames=0-23 loop=False
+  default CharacterArmature|StandUp take=CharacterArmature|StandUp frames=0-31 loop=False
+  default CharacterArmature|SwordSlash take=CharacterArmature|SwordSlash frames=0-25 loop=False
+  default CharacterArmature|Victory take=CharacterArmature|Victory frames=0-45 loop=False
+  default CharacterArmature|Walk take=CharacterArmature|Walk frames=0-30 loop=False
+  default CharacterArmature|Walk_Carry take=CharacterArmature|Walk_Carry frames=0-30 loop=False
+  clip __preview__CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip __preview__CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip __preview__CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip __preview__CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip __preview__CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip __preview__CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  node 
+  node Body [renderer SkinnedMeshRenderer]
+  node CharacterArmature
+  node CharacterArmature/Bone
+  node CharacterArmature/Bone/Body
+  node CharacterArmature/Bone/Body/Hips
+  node CharacterArmature/Bone/Body/Hips/Abdomen
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck/Head
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L/Fist.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R/Fist.R
+  node CharacterArmature/Bone/Body/UpperLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.L/LowerLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.R
+  node CharacterArmature/Bone/Body/UpperLeg.R/LowerLeg.R
+  node CharacterArmature/Bone/Foot.L
+  node CharacterArmature/Bone/Foot.R
+  node CharacterArmature/Bone/PoleTarget.L
+  node CharacterArmature/Bone/PoleTarget.R
+  components Transform,Animation
+== Stalker type=Legacy importAnimation=True
+  default CharacterArmature|Death take=CharacterArmature|Death frames=0-55 loop=False
+  default CharacterArmature|Defeat take=CharacterArmature|Defeat frames=0-60 loop=False
+  default CharacterArmature|Idle take=CharacterArmature|Idle frames=0-100 loop=False
+  default CharacterArmature|Jump take=CharacterArmature|Jump frames=0-25 loop=False
+  default CharacterArmature|PickUp take=CharacterArmature|PickUp frames=0-30 loop=False
+  default CharacterArmature|Punch take=CharacterArmature|Punch frames=0-18 loop=False
+  default CharacterArmature|RecieveHit take=CharacterArmature|RecieveHit frames=0-15 loop=False
+  default CharacterArmature|Roll take=CharacterArmature|Roll frames=0-22 loop=False
+  default CharacterArmature|Run take=CharacterArmature|Run frames=0-21 loop=False
+  default CharacterArmature|Run_Carry take=CharacterArmature|Run_Carry frames=0-21 loop=False
+  default CharacterArmature|Shoot_OneHanded take=CharacterArmature|Shoot_OneHanded frames=0-13 loop=False
+  default CharacterArmature|SitDown take=CharacterArmature|SitDown frames=0-23 loop=False
+  default CharacterArmature|StandUp take=CharacterArmature|StandUp frames=0-31 loop=False
+  default CharacterArmature|SwordSlash take=CharacterArmature|SwordSlash frames=0-25 loop=False
+  default CharacterArmature|Victory take=CharacterArmature|Victory frames=0-45 loop=False
+  default CharacterArmature|Walk take=CharacterArmature|Walk frames=0-30 loop=False
+  default CharacterArmature|Walk_Carry take=CharacterArmature|Walk_Carry frames=0-30 loop=False
+  clip __preview__CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip __preview__CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip __preview__CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip __preview__CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip __preview__CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip __preview__CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  node 
+  node Body [renderer SkinnedMeshRenderer]
+  node CharacterArmature
+  node CharacterArmature/Bone
+  node CharacterArmature/Bone/Body
+  node CharacterArmature/Bone/Body/Hips
+  node CharacterArmature/Bone/Body/Hips/Abdomen
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck/Head
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L/Fist.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R/Fist.R
+  node CharacterArmature/Bone/Body/UpperLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.L/LowerLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.R
+  node CharacterArmature/Bone/Body/UpperLeg.R/LowerLeg.R
+  node CharacterArmature/Bone/Foot.L
+  node CharacterArmature/Bone/Foot.R
+  node CharacterArmature/Bone/PoleTarget.L
+  node CharacterArmature/Bone/PoleTarget.R
+  components Transform,Animation
+== Lancer type=Legacy importAnimation=True
+  default CharacterArmature|Death take=CharacterArmature|Death frames=0-55 loop=False
+  default CharacterArmature|Defeat take=CharacterArmature|Defeat frames=0-60 loop=False
+  default CharacterArmature|Idle take=CharacterArmature|Idle frames=0-100 loop=False
+  default CharacterArmature|Jump take=CharacterArmature|Jump frames=0-25 loop=False
+  default CharacterArmature|PickUp take=CharacterArmature|PickUp frames=0-30 loop=False
+  default CharacterArmature|Punch take=CharacterArmature|Punch frames=0-18 loop=False
+  default CharacterArmature|RecieveHit take=CharacterArmature|RecieveHit frames=0-15 loop=False
+  default CharacterArmature|Roll take=CharacterArmature|Roll frames=0-22 loop=False
+  default CharacterArmature|Run take=CharacterArmature|Run frames=0-21 loop=False
+  default CharacterArmature|Run_Carry take=CharacterArmature|Run_Carry frames=0-21 loop=False
+  default CharacterArmature|Shoot_OneHanded take=CharacterArmature|Shoot_OneHanded frames=0-13 loop=False
+  default CharacterArmature|SitDown take=CharacterArmature|SitDown frames=0-23 loop=False
+  default CharacterArmature|StandUp take=CharacterArmature|StandUp frames=0-31 loop=False
+  default CharacterArmature|SwordSlash take=CharacterArmature|SwordSlash frames=0-25 loop=False
+  default CharacterArmature|Victory take=CharacterArmature|Victory frames=0-45 loop=False
+  default CharacterArmature|Walk take=CharacterArmature|Walk frames=0-30 loop=False
+  default CharacterArmature|Walk_Carry take=CharacterArmature|Walk_Carry frames=0-30 loop=False
+  clip __preview__CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip __preview__CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip __preview__CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip __preview__CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip __preview__CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip __preview__CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  node 
+  node Body [renderer SkinnedMeshRenderer]
+  node CharacterArmature
+  node CharacterArmature/Bone
+  node CharacterArmature/Bone/Body
+  node CharacterArmature/Bone/Body/Hips
+  node CharacterArmature/Bone/Body/Hips/Abdomen
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck/Head
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L/Fist.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R/Fist.R
+  node CharacterArmature/Bone/Body/UpperLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.L/LowerLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.R
+  node CharacterArmature/Bone/Body/UpperLeg.R/LowerLeg.R
+  node CharacterArmature/Bone/Foot.L
+  node CharacterArmature/Bone/Foot.R
+  node CharacterArmature/Bone/PoleTarget.L
+  node CharacterArmature/Bone/PoleTarget.R
+  components Transform,Animation
+== Warden type=Legacy importAnimation=True
+  default CharacterArmature|Death take=CharacterArmature|Death frames=0-55 loop=False
+  default CharacterArmature|Defeat take=CharacterArmature|Defeat frames=0-60 loop=False
+  default CharacterArmature|Idle take=CharacterArmature|Idle frames=0-100 loop=False
+  default CharacterArmature|Jump take=CharacterArmature|Jump frames=0-25 loop=False
+  default CharacterArmature|PickUp take=CharacterArmature|PickUp frames=0-30 loop=False
+  default CharacterArmature|Punch take=CharacterArmature|Punch frames=0-18 loop=False
+  default CharacterArmature|RecieveHit take=CharacterArmature|RecieveHit frames=0-15 loop=False
+  default CharacterArmature|Roll take=CharacterArmature|Roll frames=0-22 loop=False
+  default CharacterArmature|Run take=CharacterArmature|Run frames=0-21 loop=False
+  default CharacterArmature|Run_Carry take=CharacterArmature|Run_Carry frames=0-21 loop=False
+  default CharacterArmature|Shoot_OneHanded take=CharacterArmature|Shoot_OneHanded frames=0-13 loop=False
+  default CharacterArmature|SitDown take=CharacterArmature|SitDown frames=0-23 loop=False
+  default CharacterArmature|StandUp take=CharacterArmature|StandUp frames=0-31 loop=False
+  default CharacterArmature|SwordSlash take=CharacterArmature|SwordSlash frames=0-25 loop=False
+  default CharacterArmature|Victory take=CharacterArmature|Victory frames=0-45 loop=False
+  default CharacterArmature|Walk take=CharacterArmature|Walk frames=0-30 loop=False
+  default CharacterArmature|Walk_Carry take=CharacterArmature|Walk_Carry frames=0-30 loop=False
+  clip __preview__CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip __preview__CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip __preview__CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip __preview__CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip __preview__CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip __preview__CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip __preview__CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip __preview__CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip __preview__CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip __preview__CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Roll len=0.9166667 legacy=True fps=24
+  clip CharacterArmature|Walk len=1.25 legacy=True fps=24
+  clip CharacterArmature|Shoot_OneHanded len=0.5416667 legacy=True fps=24
+  clip CharacterArmature|RecieveHit len=0.625 legacy=True fps=24
+  clip CharacterArmature|Punch len=0.75 legacy=True fps=24
+  clip CharacterArmature|StandUp len=1.291667 legacy=True fps=24
+  clip CharacterArmature|Walk_Carry len=1.25 legacy=True fps=24
+  clip CharacterArmature|Jump len=1.041667 legacy=True fps=24
+  clip CharacterArmature|SitDown len=0.9583334 legacy=True fps=24
+  clip CharacterArmature|Defeat len=2.5 legacy=True fps=24
+  clip CharacterArmature|Run len=0.875 legacy=True fps=24
+  clip CharacterArmature|SwordSlash len=1.041667 legacy=True fps=24
+  clip CharacterArmature|Death len=2.291667 legacy=True fps=24
+  clip CharacterArmature|Victory len=1.875 legacy=True fps=24
+  clip CharacterArmature|PickUp len=1.25 legacy=True fps=24
+  clip CharacterArmature|Run_Carry len=0.875 legacy=True fps=24
+  clip CharacterArmature|Idle len=4.166667 legacy=True fps=24
+  node 
+  node Body [renderer SkinnedMeshRenderer]
+  node CharacterArmature
+  node CharacterArmature/Bone
+  node CharacterArmature/Bone/Body
+  node CharacterArmature/Bone/Body/Hips
+  node CharacterArmature/Bone/Body/Hips/Abdomen
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Neck/Head
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.L/UpperArm.L/LowerArm.L/Fist.L
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R
+  node CharacterArmature/Bone/Body/Hips/Abdomen/Torso/Shoulder.R/UpperArm.R/LowerArm.R/Fist.R
+  node CharacterArmature/Bone/Body/UpperLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.L/LowerLeg.L
+  node CharacterArmature/Bone/Body/UpperLeg.R
+  node CharacterArmature/Bone/Body/UpperLeg.R/LowerLeg.R
+  node CharacterArmature/Bone/Foot.L
+  node CharacterArmature/Bone/Foot.R
+  node CharacterArmature/Bone/PoleTarget.L
+  node CharacterArmature/Bone/PoleTarget.R
+  components Transform,Animation

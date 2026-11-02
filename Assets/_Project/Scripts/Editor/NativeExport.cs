@@ -12,8 +12,10 @@ namespace RiftForge.Editor
     public static class NativeExport
     {
         private const string AppId = "tw.mars.riftforge3d";
-        public const string Version = "1.3.1";
-        public const int Build = 5;
+        public const string Version = "1.4.0";
+        public const int Build = 6;
+        /// <summary>Player-visible app name (R8 rename; identifiers and bundle ID stay RiftForge).</summary>
+        public const string ProductName = "Sigilsmith";
         private const string ScenePath = NativeReleaseGate.MainScenePath;
 
         public static void Android()
@@ -45,7 +47,7 @@ namespace RiftForge.Editor
             Directory.CreateDirectory(output);
             PlayerSettings.SetApplicationIdentifier(namedTarget, AppId);
             PlayerSettings.companyName = "RiftForge";
-            PlayerSettings.productName = "Rift Forge 3D";
+            PlayerSettings.productName = ProductName;
             PlayerSettings.bundleVersion = Version;
             PlayerSettings.Android.bundleVersionCode = Build;
             PlayerSettings.iOS.buildNumber = Build.ToString();

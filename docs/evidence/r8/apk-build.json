@@ -1,0 +1,48 @@
+{
+  "round": "R8",
+  "date": "2026-11-02",
+  "entry": "RiftForge.Editor.RiftDevelopmentBuild.Android",
+  "attempts": [
+    {
+      "editor": "C:\Users\digimkt\Unity\Editors\6000.5.4f1\Editor\Unity.exe",
+      "projectPath": "C:\Users\digimkt\Desktop\遊戲\rift-forge-3d",
+      "flags": ["-batchmode", "-nographics", "-quit"],
+      "exitCode": 1,
+      "result": "BLOCKED: this install has no AndroidPlayer/OpenJDK, SDK or NDK (Provided path ...\AndroidPlayer\OpenJDK is not valid JDK path)"
+    },
+    {
+      "editor": "C:\Users\digimkt\Unity\HubEditors\6000.5.4f1\Editor\Unity.exe",
+      "projectPath": "C:\Users\digimkt\Desktop\遊戲\rift-forge-3d",
+      "flags": ["-batchmode", "-nographics", "-quit"],
+      "exitCode": 1,
+      "result": "FAILED: UnityException Invalid project path - non-ASCII characters; Android tools need an ASCII path"
+    },
+    {
+      "editor": "C:\Users\digimkt\Unity\HubEditors\6000.5.4f1\Editor\Unity.exe",
+      "projectPath": "C:\Users\digimkt\Desktop\RiftForgeBuild (existing junction to the same project folder, as in R6)",
+      "flags": ["-batchmode", "-nographics", "-buildTarget", "Android", "-quit"],
+      "env": "JAVA_HOME/ANDROID_HOME/ANDROID_SDK_ROOT/ANDROID_NDK_ROOT = HubEditors AndroidPlayer OpenJDK/SDK/NDK",
+      "exitCode": 0,
+      "seconds": 312,
+      "logMarkers": ["Build Finished, Result: Success.", "RIFT_DEV_BUILD_OK Android ...\Builds\Validation\RiftForge-dev.apk"]
+    }
+  ],
+  "apk": {
+    "path": "Builds/Validation/RiftForge-dev.apk",
+    "bytes": 50178400,
+    "sha256": "8ec2e65f195ba97d1d54e368449d112b57e37f4ee725bd831657b5f2fef918f9",
+    "aaptBadging": {
+      "package": "tw.mars.riftforge3d",
+      "versionCode": "6",
+      "versionName": "1.4.0",
+      "applicationLabel": "Sigilsmith (all locales incl. zh-TW)",
+      "minSdk": "26",
+      "targetSdk": "36",
+      "debuggable": true,
+      "nativeCode": "arm64-v8a"
+    },
+    "apksigner": "Verifies; signer DN C=US, O=Android, CN=Android Debug (debug signing, not production)"
+  },
+  "previousApkKept": "Builds/Validation/RiftForge-dev.R6-20261024.apk (renamed from RiftForge-dev.apk so the builder's no-overwrite guard passes; not deleted)",
+  "notVerified": ["install/launch on a device", "rendered frames", "performance p95", "production signing", "store upload"]
+}

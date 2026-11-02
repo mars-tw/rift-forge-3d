@@ -128,7 +128,7 @@ namespace RiftForge.Tests.PlayMode
             foreach (RiftEnemy enemy in game.Enemies) if (enemy.Kind == EnemyKind.Lancer) lancers++;
             Assert.That(game.ActiveEnemyCount, Is.EqualTo(4));
             Assert.That(lancers, Is.EqualTo(1));
-            StringAssert.Contains("RIFT 2", game.Hud.BannerText);
+            StringAssert.Contains("WAVE 2", game.Hud.BannerText);
         }
 
         [UnityTest]

@@ -1,0 +1,24 @@
+RiftCharacter AnimatorController (Assets/_Project/Resources/Characters/Animation/RiftCharacter.controller)
+parameters: Speed:Float, RunSpeed:Float, SlashSpeed:Float, RollSpeed:Float, Slash:Trigger, Roll:Trigger, Hit:Trigger, Dead:Bool, Victory:Bool
+state Idle clip=Idle len=4.167 loop=True
+  -> Run Speed Greater 0.4
+state Run clip=Run len=0.875 loop=True speed=RunSpeed
+  -> Idle Speed Less 0.4
+state Roll clip=Roll len=0.917 loop=False speed=RollSpeed
+  -> Idle exit=1 
+state SwordSlash clip=SwordSlash len=1.042 loop=False speed=SlashSpeed
+  -> Idle exit=1 
+state RecieveHit clip=RecieveHit len=0.625 loop=False
+  -> Idle exit=1 
+state Death clip=Death len=2.292 loop=False
+  -> Idle Dead IfNot 0
+state Victory clip=Victory len=1.875 loop=False
+  -> Idle Victory IfNot 0
+any -> Death Dead If
+any -> Victory Victory If & Dead IfNot
+any -> RecieveHit Hit If & Dead IfNot & Victory IfNot
+any -> Roll Roll If & Dead IfNot & Victory IfNot
+any -> SwordSlash Slash If & Dead IfNot & Victory IfNot
+override Stalker: Roll<-Stalker.fbx, RecieveHit<-Stalker.fbx, Run<-Stalker.fbx, SwordSlash<-Stalker.fbx, Death<-Stalker.fbx, Victory<-Stalker.fbx, Idle<-Stalker.fbx
+override Lancer: Roll<-Lancer.fbx, RecieveHit<-Lancer.fbx, Run<-Lancer.fbx, SwordSlash<-Lancer.fbx, Death<-Lancer.fbx, Victory<-Lancer.fbx, Idle<-Lancer.fbx
+override Warden: Roll<-Warden.fbx, RecieveHit<-Warden.fbx, Run<-Warden.fbx, SwordSlash<-Warden.fbx, Death<-Warden.fbx, Victory<-Warden.fbx, Idle<-Warden.fbx

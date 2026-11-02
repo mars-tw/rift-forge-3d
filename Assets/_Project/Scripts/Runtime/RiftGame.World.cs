@@ -62,8 +62,6 @@ namespace RiftForge
         private Transform blade;
         private Transform chestPlate;
         private Transform cape;
-        private Transform legLeft;
-        private Transform legRight;
         private Transform[] boots;
         private Renderer[] playerRenderers;
         private Material[] playerMaterials;
@@ -75,11 +73,6 @@ namespace RiftForge
         private Vignette vignette;
         private ChromaticAberration chromatic;
         private float chromaticKick;
-        private float walkPhase;
-        private Vector3 lastPlayerPosition;
-        private StrikeKind swingKind;
-        private float swingClock = 10f;
-        private float swingWindup = 0.06f;
         private float titleYaw;
 
         private void CreateMaterials()
@@ -331,7 +324,6 @@ namespace RiftForge
             playerController.MoveSpeed = 5.6f;
             playerController.ArenaRadius = ArenaRadius;
             player = root.transform;
-            lastPlayerPosition = player.position;
             playerRig = new GameObject("Rig").transform;
             playerRig.SetParent(player, false);
 
@@ -346,15 +338,21 @@ namespace RiftForge
                 NoShadow(dash);
             }
 
-            legLeft = Pivot("Leg L", playerRig, Vector3.zero);
-            legRight = Pivot("Leg R", playerRig, Vector3.zero);
             boots = new Transform[0];
             chestPlate = Pivot("Chest Sigil", playerRig, Vector3.zero);
             playerCharacter = CreateCharacter("Sentinel", playerRig, new Vector3(0f, -1f, 0f), .62f);
             swordPivot = Pivot("Weapon Pivot", playerRig, new Vector3(.5f, .2f, .1f));
-            blade = MakePrimitive(PrimitiveType.Cube, "Forge Blade", swordPivot, new Vector3(0f, .02f, 1.18f),
+            blade = MakePrimitive(PrimitiveType.Cube, "Forge Blade", swordPivot, new Vector3(0f, .02f, BladeGrip + .75f),
                 new Vector3(.13f, .05f, 1.5f), cyanMaterial).transform;
             NoShadow(blade.gameObject);
+            // The blade is held by the skeleton's right fist, so the authored SwordSlash arm motion swings it.
+            playerHand = playerCharacter.FindBone("Fist.R");
+            if (playerHand != null)
+            {
+                Vector3 held = (player.forward * 1.6f + Vector3.up).normalized;
+                handBladeOffset = Quaternion.Inverse(playerHand.rotation) * Quaternion.LookRotation(held, Vector3.up);
+                FollowPlayerHand();
+            }
 
             playerRenderers = playerRig.GetComponentsInChildren<Renderer>(true);
             playerMaterials = new Material[playerRenderers.Length];
@@ -380,8 +378,25 @@ namespace RiftForge
                 }
                 renderer.sharedMaterials = materials;
             }
-            var character = visual.AddComponent<RiftCharacter>(); character.Initialize(); return character;
+            var character = visual.AddComponent<RiftCharacter>();
+            character.Initialize(RiftCharacter.LoadController(resource));
+            return character;
         }
+
+        private const float BladeGrip = 0.12f;
+        private Transform playerHand;
+        private Quaternion handBladeOffset = Quaternion.identity;
+        public RiftCharacter PlayerCharacter => playerCharacter;
+        public Transform BladeTransform => blade;
+
+        /// <summary>Runs after the Animator has posed the skeleton for this frame.</summary>
+        private void FollowPlayerHand()
+        {
+            if (swordPivot == null || playerHand == null) return;
+            swordPivot.SetPositionAndRotation(playerHand.position, playerHand.rotation * handBladeOffset);
+        }
+
+        private void LateUpdate() => FollowPlayerHand();
 
         private static Transform Pivot(string name, Transform parent, Vector3 localPosition)
         {
@@ -396,7 +411,7 @@ namespace RiftForge
             if (blade == null) return;
             int bladeLevel = run.BladeLevel;
             blade.localScale = new Vector3(0.13f + 0.02f * bladeLevel, 0.05f, 1.5f + 0.22f * bladeLevel);
-            blade.localPosition = new Vector3(0f, 0.02f, 0.43f + blade.localScale.z * 0.5f);
+            blade.localPosition = new Vector3(0f, 0.02f, BladeGrip + blade.localScale.z * 0.5f);
             Material bladeMaterial = bladeLevel >= 3 ? goldMaterial : cyanMaterial;
             blade.GetComponent<Renderer>().sharedMaterial = bladeMaterial;
             chestPlate.localScale = new Vector3(0.26f + 0.06f * run.VitalityLevel, 0.34f + 0.05f * run.VitalityLevel, 0.08f);
@@ -517,8 +532,6 @@ namespace RiftForge
             Material skin = boss ? bossMaterial : kind == EnemyKind.Lancer ? lancerMaterial : enemyMaterial;
             Transform body = Pivot("Body", root.transform, new Vector3(0f, 0.6f * s, 0f));
 
-            Pivot("Leg L", root.transform, Vector3.zero);
-            Pivot("Leg R", root.transform, Vector3.zero);
             CreateCharacter(boss ? "Warden" : kind == EnemyKind.Lancer ? "Lancer" : "Stalker",
                 body, new Vector3(0f, -.6f * s, 0f), boss ? 1.05f : .6f);
 
@@ -593,11 +606,12 @@ namespace RiftForge
             if (boss != null) boss.Recolor("Torso", hurtMaterial);
         }
 
+        /// <summary>Player SwordSlash recovery after the impact frame, matching the former 0.31 s strike follow-through.</summary>
+        public const float SlashRecoverySeconds = 0.31f;
+
         private void BeginSwingAnimation(StrikeKind kind, float windupSeconds)
         {
-            swingKind = kind;
-            swingClock = 0f;
-            swingWindup = windupSeconds;
+            if (playerCharacter != null) playerCharacter.BeginSlash(windupSeconds, SlashRecoverySeconds);
         }
 
         private void CreateSlash(StrikeKind kind)
@@ -661,74 +675,17 @@ namespace RiftForge
         private void AnimatePlayer(float unscaled)
         {
             if (player == null || playerRig == null) return;
-            float dt = Time.deltaTime;
-            Vector3 moved = player.position - lastPlayerPosition;
-            moved.y = 0f;
-            lastPlayerPosition = player.position;
-            float speed = dt > 0f ? moved.magnitude / dt : 0f;
-            float moving = Mathf.Clamp01(speed / 5f);
-            walkPhase += moved.magnitude * 3.4f;
-            float legSwing = Mathf.Sin(walkPhase) * 38f * moving;
-            legLeft.localRotation = Quaternion.Euler(legSwing, 0f, 0f);
-            legRight.localRotation = Quaternion.Euler(-legSwing, 0f, 0f);
-            float breathe = Mathf.Sin(Time.time * 2.4f) * 0.025f;
-            float bob = Mathf.Abs(Mathf.Sin(walkPhase)) * 0.06f * moving;
-            if (cape != null) cape.localRotation = Quaternion.Euler(14f + moving * 28f + Mathf.Sin(Time.time * 3f) * 4f, 0f, 0f);
-
-            // Strike pose: anticipation (wind-up) -> impact sweep -> recovery.
-            swingClock += dt;
-            float yaw = 0f, rigYaw = 0f, hop = 0f, lunge = 0f, pitch = 0f;
-            float impactEnd = swingWindup + 0.09f;
-            float recoveryEnd = impactEnd + 0.22f;
-            float startYaw = 105f, endYaw = -80f;
-            if (swingKind == StrikeKind.Cross) { startYaw = -85f; endYaw = 95f; }
-            if (swingClock < swingWindup)
+            // All body motion comes from the skeletal AnimatorController; the rig itself never
+            // squashes, leans, bobs or spins to imitate an action.
+            playerRig.localPosition = Vector3.zero;
+            playerRig.localRotation = Quaternion.identity;
+            playerRig.localScale = Vector3.one;
+            if (playerCharacter != null)
             {
-                float t = swingClock / Mathf.Max(0.01f, swingWindup);
-                float e = t * t;
-                yaw = Mathf.Lerp(0f, startYaw, e);
-                pitch = -20f * e;
-                if (swingKind == StrikeKind.Burst || swingKind == StrikeKind.Finisher) hop = -0.12f * e;
+                playerCharacter.SetFrozen(paused);
+                playerCharacter.SetDead(run.Phase == RunPhase.Defeat);
+                playerCharacter.SetVictory(run.Phase == RunPhase.Victory);
             }
-            else if (swingClock < impactEnd)
-            {
-                float t = (swingClock - swingWindup) / 0.09f;
-                float e = 1f - (1f - t) * (1f - t);
-                switch (swingKind)
-                {
-                    case StrikeKind.Finisher:
-                        rigYaw = Mathf.Lerp(0f, 360f, e); yaw = -30f; hop = Mathf.Sin(t * Mathf.PI) * 0.28f; break;
-                    case StrikeKind.Burst:
-                        rigYaw = Mathf.Lerp(0f, 720f, e); yaw = -10f; hop = Mathf.Sin(t * Mathf.PI) * 0.5f; break;
-                    case StrikeKind.Counter:
-                        yaw = 0f; lunge = Mathf.Sin(t * Mathf.PI) * 0.6f; pitch = 10f; break;
-                    default:
-                        yaw = Mathf.Lerp(startYaw, endYaw, e); pitch = 12f * Mathf.Sin(t * Mathf.PI); break;
-                }
-            }
-            else if (swingClock < recoveryEnd)
-            {
-                float t = (swingClock - impactEnd) / 0.22f;
-                float e = t * t * (3f - 2f * t);
-                bool spun = swingKind == StrikeKind.Finisher || swingKind == StrikeKind.Burst || swingKind == StrikeKind.Counter;
-                yaw = Mathf.Lerp(spun ? (swingKind == StrikeKind.Counter ? 0f : -30f) : endYaw, 0f, e);
-            }
-
-            if (playerCharacter != null && !paused)
-            {
-                if (run.Phase == RunPhase.Defeat) playerCharacter.Pose("Death", dt, 1.8f, false);
-                else if (hurtFlash > 0) playerCharacter.Pose("RecieveHit", dt, .22f, false);
-                else if (dodgeTime > 0) playerCharacter.Pose("Roll", dt, .25f, false);
-                else if (swingClock < recoveryEnd)
-                    playerCharacter.SampleAt("SwordSlash", swingClock < swingWindup ? .4f * swingClock / swingWindup : .4f + .6f * (swingClock - swingWindup) / .31f);
-                else playerCharacter.Pose(moving > .1f ? "Run" : "Idle", dt);
-            }
-            float dodgeLean = dodgeTime > 0f ? 25f : 0f;
-            playerRig.localPosition = new Vector3(0f, bob + hop, lunge);
-            playerRig.localRotation = Quaternion.Euler(dodgeLean + moving * 8f, rigYaw, 0f);
-            float squash = dodgeTime > 0f ? 0.85f : 1f;
-            playerRig.localScale = new Vector3(1f + (1f - squash) * 0.5f, (1f + breathe) * squash, 1f);
-            swordPivot.localRotation = Quaternion.Euler(pitch, yaw, 0f);
 
             if (hurtFlash > 0f)
             {

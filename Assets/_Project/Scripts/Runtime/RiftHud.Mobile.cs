@@ -38,7 +38,7 @@ namespace RiftForge
         private static string LocalizeKey(string value)
         {
             if (value == "THE WARDEN ENRAGES") return "守門者狂暴";
-            if (value.StartsWith("RIFT ")) return "裂隙 " + value.Substring(5);
+            if (value.StartsWith("WAVE ")) return "爐關 " + value.Substring(5);
             if (value == "TAP STRIKE 3x IN A ROW FOR A FORGE FINISHER") return "左手拖曳移動，右手長按斬擊；三連擊觸發終結技";
             return value;
         }
@@ -121,7 +121,7 @@ namespace RiftForge
             RectTransform overlay = AddImage(safeRoot, "Hurt Overlay", new Color(0.85f,0.05f,0.05f,0), edgeGlow, false);
             Stretch(overlay); overlay.SetAsFirstSibling(); hurtOverlay = overlay.GetComponent<Image>();
             CreateTitle(); CreateCombat(player); CreateForge(); CreatePause();
-            victoryPanel = OutcomePanel(0, "Victory", "裂隙已封印", "爐火記得你這次的選擇。", Gold);
+            victoryPanel = OutcomePanel(0, "Victory", "爐域已封印", "爐火記得你這次的選擇。", Gold);
             defeatPanel = OutcomePanel(1, "Defeat", "核心破碎", "保留印記，換種鍛造再挑戰。", Cyan);
             floatLayer = NewRect("Floating Text", safeRoot); Stretch(floatLayer);
             CreateBanner();
@@ -131,7 +131,7 @@ namespace RiftForge
         private void CreateTitle()
         {
             titlePanel = MobilePanel("Title");
-            titleLogo = MobileText(titlePanel.transform, "裂隙鍛造", 38, Cyan, new Vector4(20,90,350,68), new Vector4(20,24,360,58));
+            titleLogo = MobileText(titlePanel.transform, "鍛印師", 38, Cyan, new Vector4(20,90,350,68), new Vector4(20,24,360,58));
             titleBest = MobileText(titlePanel.transform, "", 16, Gold, new Vector4(20,165,350,34), new Vector4(20,88,360,32));
             MobileText(titlePanel.transform, "左手拖曳移動，右手長按斬擊\n紅圈落點前閃避，接兩倍反擊", 17, White,
                 new Vector4(20,210,350,60), new Vector4(20,132,360,56));
@@ -141,7 +141,7 @@ namespace RiftForge
             routeBody = MobileText(titlePanel.transform, "", 17, White, new Vector4(24,390,342,64), new Vector4(426,110,398,60));
             progressText = MobileText(titlePanel.transform, "", 14, Muted, new Vector4(14,465,362,68), new Vector4(20,210,380,68));
             dailyText = MobileText(titlePanel.transform, "", 15, Gold, new Vector4(14,555,362,50), new Vector4(426,188,398,50));
-            var start = MobileButton(titlePanel.transform, "進入裂隙", Gold, () => game.StartSelectedRun(),
+            var start = MobileButton(titlePanel.transform, "開爐出戰", Gold, () => game.StartSelectedRun(),
                 new Vector4(30,650,330,60), new Vector4(450,270,350,58), out startLabel);
             titleStart = (RectTransform)start.transform;
             MobileButton(titlePanel.transform, "初鍛引導", Cyan, () => game.StartInitiation(),
@@ -201,7 +201,7 @@ namespace RiftForge
         private void CreateForge()
         {
             forgePanel=MobilePanel("The Forge");
-            MobileText(forgePanel.transform,"裂隙鍛爐",28,Gold,new Vector4(20,42,350,50),new Vector4(20,16,804,44));
+            MobileText(forgePanel.transform,"波間鍛爐",28,Gold,new Vector4(20,42,350,50),new Vector4(20,16,804,44));
             forgeSummary=MobileText(forgePanel.transform,"",17,White,new Vector4(20,100,350,36),new Vector4(20,62,804,30));
             storyText=MobileText(forgePanel.transform,"",15,Muted,new Vector4(20,136,350,44),new Vector4(444,90,380,52));
             contractButton=MobileButton(forgePanel.transform,"下波委託：不接委託",Cyan,()=>game.CycleContract(),
@@ -228,7 +228,7 @@ namespace RiftForge
         private void CreatePause()
         {
             pausePanel=MobilePanel("Pause");
-            MobileText(pausePanel.transform,"裂隙已暫停",32,White,new Vector4(20,170,350,64),new Vector4(20,36,804,54));
+            MobileText(pausePanel.transform,"戰鬥已暫停",32,White,new Vector4(20,170,350,64),new Vector4(20,36,804,54));
             pauseStats=MobileText(pausePanel.transform,"",17,Muted,new Vector4(20,260,350,48),new Vector4(20,100,804,40));
             MobileButton(pausePanel.transform,"繼續戰鬥",Cyan,()=>game.SetPaused(false),new Vector4(30,380,330,60),new Vector4(242,166,360,52),out _);
             MobileButton(pausePanel.transform,"重新挑戰",Gold,()=>game.StartSelectedRun(),new Vector4(30,470,330,60),new Vector4(242,234,360,52),out _);

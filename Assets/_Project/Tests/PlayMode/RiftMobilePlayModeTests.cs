@@ -73,7 +73,7 @@ namespace RiftForge.Tests.PlayMode
             foreach(var route in new[]{RiftRoute.Echo,RiftRoute.Hunt,RiftRoute.Crucible})
             {
                 game.ReturnToTitle(); game.SelectRoute((int)route-(int)game.SelectedRoute);
-                var start=game.Hud.GetComponentsInChildren<Button>().First(b=>b.GetComponentInChildren<Text>().text=="進入裂隙");
+                var start=game.Hud.GetComponentsInChildren<Button>().First(b=>b.GetComponentInChildren<Text>().text=="開爐出戰");
                 start.onClick.Invoke();
                 Assert.That(game.Run.Route,Is.EqualTo(route));
                 for(int wave=1;wave<=3;wave++)
@@ -93,7 +93,7 @@ namespace RiftForge.Tests.PlayMode
                         next.onClick.Invoke();
                     }
                 }
-                Assert.That(game.Hud.GetComponentsInChildren<Text>().Any(t=>t.text=="裂隙已封印"),Is.True);
+                Assert.That(game.Hud.GetComponentsInChildren<Text>().Any(t=>t.text=="爐域已封印"),Is.True);
             }
         }
         [UnityTest] public IEnumerator EchoFollowupIsTelegraphedAndDoesNotDamageBeforeImpact()

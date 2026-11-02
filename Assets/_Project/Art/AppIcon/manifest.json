@@ -1,0 +1,19 @@
+{
+  "model": "gpt-image-2-2026-04-21",
+  "prompt": "Mobile game app icon, square, full-bleed, no text, no letters, no border, no rounded frame. A single heroic sword standing point-down on a glowing molten-orange circular forge sigil (a round rune seal on an anvil-like stone), the blade crackling with bright cyan rift energy and small sparks. Deep navy blue background with a faint circular crack of cyan light behind the sword. Bold readable silhouette that stays clear at 64 pixels, strong rim light, painterly stylized 3D render look, clean composition with the sword centered and occupying about 70 percent of the height, limited palette: deep navy, cyan, molten orange, gold. Not pixel art, no characters, no crowds.",
+  "created_utc": "2026-11-02T07:37:20.060588+00:00",
+  "selected": "rf_a_1.png (candidate 1 of 3)",
+  "source_sha256": "1cee03ee959efd6dfe2bb1a8a212f33e498dbfdd69cc5e0e1a4b40d3a60f7209",
+  "postprocess": [
+    "icon_1024: candidate converted to opaque RGB, unchanged pixels",
+    "icon_play_512: Lanczos downscale",
+    "icon_adaptive_bg: Lanczos 432 full-bleed (subject centred inside the 66% safe zone)",
+    "icon_adaptive_fg: fully transparent 432 layer (artwork carried by the background layer)"
+  ],
+  "files": {
+    "icon_1024.png": "4d2e7996d26ad94b3e5b87ac1b21582cea9a2dff932cc89158bc7c2f459ea213",
+    "icon_adaptive_bg.png": "04f7da40bfb2e8bd2243e75f756a23fde15c98e8b80e9a91f90626e28905ad6d",
+    "icon_adaptive_fg.png": "f346e5f985214d9a9ba3ea19ade63f90f1c896b570688fa240465f4b70c5876d",
+    "icon_play_512.png": "b809f0fea19d162ec835d9c30bf01b8e68d450e80f425389d2b21a777c7b606b"
+  }
+}

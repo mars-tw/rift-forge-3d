@@ -166,7 +166,7 @@ namespace RiftForge
                 dailyText.text = game.Progress.DailyText;
                 resumeRun.interactable = game.HasCheckpoint;
                 initiationLabel.text = game.Progress.initiationComplete ? "重練初鍛" : "初鍛引導";
-                startLabel.text = game.Progress.IsUnlocked(game.SelectedRoute) ? "進入裂隙" : $"需要 {RiftRoutes.RequiredSeals(game.SelectedRoute)} 枚印記";
+                startLabel.text = game.Progress.IsUnlocked(game.SelectedRoute) ? "開爐出戰" : $"需要 {RiftRoutes.RequiredSeals(game.SelectedRoute)} 枚印記";
 
             }
             else if (phase == RunPhase.Combat)

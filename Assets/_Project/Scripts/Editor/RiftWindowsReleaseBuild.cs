@@ -12,8 +12,8 @@ namespace RiftForge.Editor
     public static class RiftWindowsReleaseBuild
     {
         public const string RequiredUnityVersion = "6000.5.4f1";
-        public const string Version = "1.3.1";
-        public const int Build = 5;
+        public const string Version = "1.4.0";
+        public const int Build = 6;
         public const string OutputPath = "Builds/Release/RiftForge.exe";
         private const string ExpectedSdkRuntimeSha256 = "03c2c29cf777f14e7512b491f14af1af570e59cd3fd1f23dffc19bfbe791a248";
 
@@ -57,7 +57,7 @@ namespace RiftForge.Editor
                 || !string.Equals(PlayerSettings.iOS.buildNumber, Build.ToString(), StringComparison.Ordinal)
                 || !string.Equals(NativeExport.Version, Version, StringComparison.Ordinal)
                 || NativeExport.Build != Build)
-                throw new BuildFailedException("ProjectSettings, NativeExport and native config must all be version 1.3.1 / build 5.");
+                throw new BuildFailedException("ProjectSettings, NativeExport and native config must all be version 1.4.0 / build 6.");
 
             string output = Path.GetFullPath(OutputPath);
             string outputRoot = Path.GetDirectoryName(output) ?? throw new BuildFailedException("Release output parent is invalid.");
