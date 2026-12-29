@@ -1,3 +1,5 @@
+[Android 隱私權政策](https://mars-tw.github.io/rift-forge-3d/android-privacy.html) · [Google Play Games 介接原始碼](native/play-games/README.md)
+
 # 鍛印師 Sigilsmith
 
 Unity 6000.5.4f1 的離線單機動作遊戲。R8 為 1.4.0／build 6。程式代號仍是 Rift Forge（命名空間 `RiftForge`、Bundle ID `tw.mars.riftforge3d` 不變）；R8 起畫面與商店名稱改為「鍛印師」，英文 Sigilsmith。
